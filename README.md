@@ -35,3 +35,7 @@ verify_customer, check_warranty, get_pickup_slots, read back, clear yes, book_re
 | [eval_set.md](eval_set.md) | 34 test cases |
 | [tests/api_truth.md](tests/api_truth.md) | Real API responses the prompt is built on |
 | [one-pager/](one-pager) | Prompt, tool JSON and test log in one folder |
+
+## Current status
+
+29 pass, 5 partial, 0 fail in chat (see test_log.md). Transfer Call is configured but not tested on a live call, and the agent does not call it every time. The two-try verify limit is not always kept.
