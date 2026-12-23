@@ -120,3 +120,7 @@ After a voice call where a dictated number was missed and the agent cut in: repl
 ## Speech-to-text change (23 Dec, about 13:12 IST)
 
 On voice calls Syl wrote the start of a dictated number as Hindi words. Switched to Deepgram nova-3, endpointing 1000 ms, linear delay 500 ms. Not re-tested. Devanagari Hindi flows were tested on the prompt only, so spoken Hindi may now be weaker.
+
+## Third voice fix (23 Dec, about 13:16 IST)
+
+Removed the rule that made the agent say "Go on" after a complete number. Added a short-reply rule. Speech-to-text is now Soniox v5 for Hinglish; speaking speed 1.15. Typed chat: one English and one Hinglish booking both completed with RPL-6400, though some Hinglish-call replies were in English. Not tested by voice.
