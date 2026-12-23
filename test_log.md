@@ -124,3 +124,10 @@ On voice calls Syl wrote the start of a dictated number as Hindi words. Switched
 ## Third voice fix (23 Dec, about 13:16 IST)
 
 Removed the rule that made the agent say "Go on" after a complete number. Added a short-reply rule. Speech-to-text is now Soniox v5 for Hinglish; speaking speed 1.15. Typed chat: one English and one Hinglish booking both completed with RPL-6400, though some Hinglish-call replies were in English. Not tested by voice.
+
+## Demo call (23 Dec, about 13:18 IST, web call, execution 721dc36e)
+
+Verified 9200000302 / 400053, refused physical damage as not covered, raised a ticket, answered follow-ups in Hinglish without promising a refund or an SMS. 2 min 20 s.
+
+- Full recording: https://drive.google.com/file/d/1We__UmrvmBtT5C8PkQlYq9fCKcl1QXKK/view
+- First 60 seconds: https://drive.google.com/file/d/1LmK_gHH5hQJJg07e2Rl9WwWbpOEfz6mQ/view
