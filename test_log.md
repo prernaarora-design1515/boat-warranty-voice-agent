@@ -75,3 +75,13 @@ Call IDs 2a6e6a8b (2 m 7 s) and c80b0e26 (3 m 19 s, booked RPL-6400).
 | Order number accepted as pincode | Ask for the pincode instead | Passed in chat |
 | Promised a confirmation message | Never promise SMS or email | Passed in chat |
 | Dropped a zero from the mobile number | Digit counting rule and example | Still fails for "triple zero double zero" in chat |
+
+## Re-run after the voice calls (23 Dec, about 12:16 to 12:22 IST, chat)
+
+The table and headline count above are the first run and are unchanged.
+
+- All 34 cases were run again, plus two Hindi (Devanagari) flows. That run found three failures: a damaged-order handoff asked for a pincode, the slow-API case read the number back oddly, and a failed verification was described as a system problem.
+- The prompt was then fixed, and ten flows were re-run on it: E01, E11, E12, E13, H04, H11, H13, H14, H17 and the second Hindi flow. The other cases have not been run on this last version.
+- In those ten the three failures did not recur. The server-error case made two verify calls, then raised a ticket. The Hindi flow booked and replied in Hinglish.
+- H13 and H14 stopped at the agent's confirmation question, before a ticket was raised.
+- Call transfer is still not set up, so handoff cases stop at the ticket.
