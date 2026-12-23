@@ -116,3 +116,7 @@ Transfer Call is now configured on the agent. The number is kept out of this rep
 ## Voice timing change (23 Dec, about 13:05 IST)
 
 After a voice call where a dictated number was missed and the agent cut in: reply delay 300 ms to 1200 ms, words needed to interrupt 2 to 4, and a prompt rule to join numbers said in pieces. Not re-tested in chat or voice.
+
+## Speech-to-text change (23 Dec, about 13:12 IST)
+
+On voice calls Syl wrote the start of a dictated number as Hindi words. Switched to Deepgram nova-3, endpointing 1000 ms, linear delay 500 ms. Not re-tested. Devanagari Hindi flows were tested on the prompt only, so spoken Hindi may now be weaker.
