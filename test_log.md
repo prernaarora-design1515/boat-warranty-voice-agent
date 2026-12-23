@@ -5,6 +5,7 @@
 - Method: Bolna Chat (text), 23 Dec 2026. Call IDs are the first 8 characters of the Bolna execution ID.
 - Latency is per caller turn, from the execution log: caller message to final reply, tool calls included. Text chat has no speech-to-text or text-to-speech, so voice latency will be higher.
 - Voice web calls: not yet run.
+- Retest after this log: H12 passed on the latest prompt in chat (read-back, haan, one booking). The table shows the earlier failed run.
 - Each row is the latest run of that case. The prompt was tightened during testing, and earlier passes were not all re-run on the final version.
 - Cost: 58 chat runs cost about $0.3 in LLM usage. Voice estimate: $0.04/min x 3 min = $0.12 a call (about Rs 10.8 at Rs 90/$). The 3 minutes is an estimate until voice calls are logged.
 
