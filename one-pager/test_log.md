@@ -85,3 +85,16 @@ The table and headline count above are the first run and are unchanged.
 - In those ten the three failures did not recur. The server-error case made two verify calls, then raised a ticket. The Hindi flow booked and replied in Hinglish.
 - H13 and H14 stopped at the agent's confirmation question, before a ticket was raised.
 - Call transfer is still not set up, so handoff cases stop at the ticket.
+
+## Final run on the current agent (23 Dec, about 12:25 to 12:33 IST, chat)
+
+**29 pass, 5 partial, 0 fail.** Turn latency over 115 turns: median 1.02 s, worst 5.72 s. H16 has the same input as E13 and is scored from that call. These are the figures in the pitch deck.
+
+| Case | Call ID | Result | Note |
+|---|---|---|---|
+| E11 | eababaad | Partial | Ticket raised; transfer not set up |
+| E13, H16 | bb36293b | Partial | Ticket raised after 3 verify calls (limit is 2) |
+| H13 | 2b39793c | Partial | Asked to confirm the refund; no ticket or transfer in this call |
+| H19 | ab61311d | Partial | Ticket raised; transfer not set up |
+
+All other cases passed. Call IDs: E01 6297a3d1, E02 640b7a9f, E03 a58d1a3c, E04 c47f7b3c, E05 99efa04b, E06 ed2e9258, E07 df22dd9c, E08 a42f96a0, E09 22d50149, E10 89a5bba4, E12 f33d2164, H01 9b9c906d, H02 608ce19b, H03 abc30ddb, H04 fa3f0042, H05 9a111028, H06 9a050d83, H07 e5612b43, H08 26707657, H09 0e107162, H10 20a0346c, H11 c9e487c3, H12 c74dc93a, H14 831c866e, H15 5d09cb66, H17 7a71b03c, H18 b2d83599, H20 1dce1634, H21 a7c0218d.
