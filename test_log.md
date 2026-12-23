@@ -112,3 +112,7 @@ Transfer Call is now configured on the agent. The number is kept out of this rep
 | E01, H03, H06, H07, H08, H12 | 1 each | n/a | behaved as expected | Pass |
 
 **Count: 29 pass, 5 partial, 0 fail.** The other 23 cases were last run on the previous prompt.
+
+## Voice timing change (23 Dec, about 13:05 IST)
+
+After a voice call where a dictated number was missed and the agent cut in: reply delay 300 ms to 1200 ms, words needed to interrupt 2 to 4, and a prompt rule to join numbers said in pieces. Not re-tested in chat or voice.
