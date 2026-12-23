@@ -9,7 +9,7 @@ A buyer's product stops working. Every support call needs the same checks: who i
 
 ```mermaid
 flowchart LR
-  C[Caller] --> STT[STT: Deepgram nova-3]
+  C[Caller] --> STT[STT: Bolna Syl]
   STT --> LLM[LLM: Gemma 4 26B + system prompt]
   LLM --> TTS[TTS: ElevenLabs Turbo v2.5]
   TTS --> C

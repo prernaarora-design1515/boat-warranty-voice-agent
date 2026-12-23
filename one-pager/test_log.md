@@ -4,7 +4,7 @@
 
 - Method: Bolna Chat (text), 23 Dec 2026. Call IDs are the first 8 characters of the Bolna execution ID.
 - Latency is per caller turn, from the execution log: caller message to final reply, tool calls included. Text chat has no speech-to-text or text-to-speech, so voice latency will be higher.
-- Voice web calls: not yet run.
+- Voice web calls: two run, see the last section.
 - Retest after this log: H12 passed on the latest prompt in chat (read-back, haan, one booking). The table shows the earlier failed run.
 - Each row is the latest run of that case. The prompt was tightened during testing, and earlier passes were not all re-run on the final version.
 - Cost: 58 chat runs cost about $0.3 in LLM usage. Voice estimate: $0.04/min x 3 min = $0.12 a call (about Rs 10.8 at Rs 90/$). The 3 minutes is an estimate until voice calls are logged.
@@ -63,3 +63,15 @@
 - Transfer Call is not configured (no transfer number yet), so handoffs stop after the ticket.
 - Server errors can still trigger one extra verify call.
 - Hinglish: replies are mostly English and the slot flow can stall.
+
+## Voice web calls (23 Dec, 11:55 and 11:58 IST)
+
+Call IDs 2a6e6a8b (2 m 7 s) and c80b0e26 (3 m 19 s, booked RPL-6400).
+
+| Found | Change | Status |
+|---|---|---|
+| Male voice, not Indian, too excited | Meera (Indian English, female), stability 0.75, speed 0.95 | Not yet heard on a call |
+| Hindi speech got no response | Speech-to-text changed from Deepgram nova-3 to Bolna Syl | Not yet tested by voice |
+| Order number accepted as pincode | Ask for the pincode instead | Passed in chat |
+| Promised a confirmation message | Never promise SMS or email | Passed in chat |
+| Dropped a zero from the mobile number | Digit counting rule and example | Still fails for "triple zero double zero" in chat |
